@@ -1,0 +1,291 @@
+{
+  "charter": {
+    "title": "NorthAm Cloud Databases & Global Data Management TPC",
+    "tagline": "For Technical Sellers. By Technical Sellers.",
+    "mission": "As trusted technical advisors we facilitate Google Cloud Database adoption and consumption growth through deep engineering expertise, stakeholder partnership, and customer obsession. We lead strategic partnerships with Product Management and Engineering, creating bi-directional feedback loops that accelerate product innovation and enterprise modernization.",
+    "quickLinks": [
+      { "label": "go/northam-databases", "url": "https://sites.google.com/google.com/cloud-ce-db/home", "badge": "Legacy Portal" },
+      { "label": "go/tpcs", "url": "http://go/tpcs", "badge": "Global TPC Hub" },
+      { "label": "go/databases", "url": "http://go/databases", "badge": "Product Hub" },
+      { "label": "go/demos", "url": "http://go/demos", "badge": "Live Demos" },
+      { "label": "go/northam-db-ce-assets", "url": "http://go/northam-db-ce-assets", "badge": "Reusable Assets" },
+      { "label": "go/dm-specialist-drive", "url": "http://go/dm-specialist-drive", "badge": "Shared Drive" },
+      { "label": "go/dbceorg", "url": "http://go/dbceorg", "badge": "Org Chart" },
+      { "label": "Cloud Updates 📢", "url": "https://chat.google.com/app/chat/AAAA0P660jI", "badge": "Google Chat" }
+    ],
+    "crossFunctionalTeams": [
+      {
+        "name": "Database Sales Specialists (DBSS)",
+        "role": "Pipeline & Commercial Strategy",
+        "description": "Target and secure high-value database customers, align database strategy with regional growth plans, and remove commercial bottlenecks to secure customer commitments.",
+        "actionLabel": "Engage via Vector / Account Team"
+      },
+      {
+        "name": "Database Black Belt Team",
+        "role": "Deep Technical Escalation & Complex Migrations",
+        "description": "Supports CEs, FSRs, Solutions Engineering, PSO, and Partners on complex database architectures, heterogeneous migrations, and bake-offs. Escalate here when you're in it deep.",
+        "actionLabel": "Request Black Belt Support"
+      },
+      {
+        "name": "Product Management (PM) & Engineering",
+        "role": "Roadmap Interlocks & Feature Escalations",
+        "description": "Partner with PMs when customers have specific roadmap requirements, TDBs (Technical Deal Blockers), or under-the-hood architectural questions.",
+        "actionLabel": "Browse PM Directory Below"
+      },
+      {
+        "name": "Professional Services (PSO) & TAM SMEs",
+        "role": "Stage 3-4 Implementation & Architecture",
+        "description": "Part of Cloud Customer Experience (CCE) helping our largest customers execute complex database migrations and production rollouts.",
+        "actionLabel": "go/tam-sme-databases"
+      }
+    ]
+  },
+  "migrationTools": [
+    {
+      "id": "dma",
+      "name": "Database Migration Assessment (DMA)",
+      "category": "Heterogeneous & Homogeneous Assessment",
+      "supportedSources": ["Oracle", "SQL Server", "MySQL", "PostgreSQL"],
+      "supportedTargets": ["AlloyDB", "Cloud SQL", "Oracle@Google Cloud", "Spanner"],
+      "whenToUse": "Use when executing a Google Funded Database Assessment or right-sizing homogeneous & heterogeneous database migrations to GCP.",
+      "highlights": [
+        "Oracle -> Bare Metal Solution / Oracle Database@Google Cloud or AlloyDB / Cloud SQL (PostgreSQL)",
+        "SQL Server -> Cloud SQL for SQL Server or AlloyDB / Cloud SQL (PostgreSQL)",
+        "MySQL -> Cloud Spanner or Cloud SQL for MySQL",
+        "Collects schema complexity, feature usage, and sizing telemetry automatically"
+      ],
+      "link": "https://sites.google.com/google.com/cloud-ce-db/tools"
+    },
+    {
+      "id": "migration-center",
+      "name": "Google Cloud Migration Center",
+      "category": "Estate Discovery & Homogeneous Sizing",
+      "supportedSources": ["MySQL", "PostgreSQL", "SQL Server"],
+      "supportedTargets": ["Cloud SQL", "AlloyDB"],
+      "whenToUse": "Best starting point when you do not know the customer's broader infrastructure estate and need rapid TCO and homogeneous database assessments.",
+      "highlights": [
+        "Performs homogeneous database assessments for MySQL, PostgreSQL, and SQL Server",
+        "AI-powered quick assessments for rapid fleet sizing and TCO estimation",
+        "Note: Does not perform heterogeneous code conversion (use DMA + DMS for heterogeneous)"
+      ],
+      "link": "https://cloud.google.com/migration-center/docs"
+    },
+    {
+      "id": "smt",
+      "name": "Spanner Migration Tool (SMT)",
+      "category": "Distributed Database Assessment & Migration",
+      "supportedSources": ["MySQL", "PostgreSQL", "Cassandra", "DynamoDB"],
+      "supportedTargets": ["Spanner"],
+      "whenToUse": "Standalone open-source tool for Cloud Spanner evaluation, schema modeling, and minimal-downtime data migration.",
+      "highlights": [
+        "Ingests schema and data directly from source DB or pg_dump / mysqldump files",
+        "Recommends interleaved tables, primary keys, and shard-free schema adjustments",
+        "Orchestrates bulk load + Datastream live CDC cutover"
+      ],
+      "link": "https://github.com/GoogleCloudPlatform/spanner-migration-tool"
+    },
+    {
+      "id": "firestore-assessment",
+      "name": "Firestore Migration Assessment Suite (MongoDB -> Firestore)",
+      "category": "NoSQL Document Compatibility",
+      "supportedSources": ["MongoDB"],
+      "supportedTargets": ["Firestore"],
+      "whenToUse": "Unified assessment suite for evaluating MongoDB workloads moving to Firestore with MongoDB compatibility.",
+      "highlights": [
+        "Data Type Compatibility: Identifies MongoDB data types requiring mapping",
+        "Operator Compatibility: Audits query operators against Firestore's advanced query engine",
+        "Index Compatibility: Validates compound and array index structures"
+      ],
+      "link": "https://github.com/gsbingo17/firestore-migration-assessment"
+    },
+    {
+      "id": "dms-gemini",
+      "name": "Database Migration Service (DMS) with Gemini Code Conversion",
+      "category": "Serverless Replication & AI Code Conversion",
+      "supportedSources": ["Oracle", "SQL Server", "MySQL", "PostgreSQL"],
+      "supportedTargets": ["AlloyDB", "Cloud SQL"],
+      "whenToUse": "End-to-end serverless CDC replication with built-in Gemini-assisted PL/SQL and T-SQL to PostgreSQL code translation.",
+      "highlights": [
+        "Translates stored procedures, functions, packages, and multi-result-set T-SQL to PL/pgSQL",
+        "Supports PSC-only enabled Cloud SQL and AlloyDB instances",
+        "Can also be used for zero-downtime disk shrinking on Cloud SQL for SQL Server"
+      ],
+      "link": "https://cloud.google.com/database-migration"
+    }
+  ],
+  "goldenAssets": [
+    {
+      "id": "asset-1",
+      "title": "AlloyDB Reusable Demo Architectures (go/demos)",
+      "product": "AlloyDB",
+      "type": "Live Demo",
+      "level": "L200/L300",
+      "description": "Production-ready AlloyDB & AlloyDB AI demo environments showcasing ScaNN vector search, Hybrid Search (BM25 + RRF), and Gemini AI functions.",
+      "url": "http://go/demos",
+      "owner": "Nisa Meshal / Database TPC"
+    },
+    {
+      "id": "asset-2",
+      "title": "Database Center — Fleet Intelligence Demo",
+      "product": "AI & Agentic Databases",
+      "type": "Live Demo",
+      "level": "L200",
+      "description": "Single pane of glass for database fleet management, security posture, backup compliance, and Gemini-powered Database Operations Agents.",
+      "url": "https://sites.google.com/google.com/cloud-ce-db/resources",
+      "owner": "Database TPC"
+    },
+    {
+      "id": "asset-3",
+      "title": "Golden Cloud SQL & Enterprise Plus Deck (go/cloudsql-golden)",
+      "product": "Cloud SQL",
+      "type": "Pitch Deck",
+      "level": "L100/L200",
+      "description": "Customer-shareable Golden L100/L200 pitch deck covering Cloud SQL Enterprise vs. Enterprise Plus, 99.99% availability, data cache, and blue-green deployments.",
+      "url": "http://go/cloudsql-golden",
+      "owner": "Cloud SQL PM / Outbound"
+    },
+    {
+      "id": "asset-4",
+      "title": "Cloud SQL Roadmap & Compete Battlecard",
+      "product": "Cloud SQL",
+      "type": "Battlecard & Roadmap",
+      "level": "L200",
+      "description": "Latest Cloud SQL roadmap deck (go/cloud-sql-roadmap-deck), IDC TCO study with Enterprise Plus addendum, and AWS RDS/Aurora competitive battlecard.",
+      "url": "http://go/cloud-sql-roadmap-deck",
+      "owner": "Cloud SQL Team"
+    },
+    {
+      "id": "asset-5",
+      "title": "NorthAm Database Specialist CE Reusable Assets",
+      "product": "All Databases",
+      "type": "Asset Repository",
+      "level": "L200/L300",
+      "description": "Centralized repository of NorthAm DB CE scripts, Terraform templates, PoC guides, and enablement recordings (go/northam-db-ce-assets).",
+      "url": "http://go/northam-db-ce-assets",
+      "owner": "NorthAm DB CE"
+    },
+    {
+      "id": "asset-6",
+      "title": "Spanner Multi-Model & Spanner Graph Deep Dive",
+      "product": "Spanner",
+      "type": "Technical Deck",
+      "level": "L300",
+      "description": "Architecture deck and customer case studies (Target, PlayStation) covering Spanner Graph, Spanner Omni, Queues, and Cassandra CQL compatibility.",
+      "url": "http://go/databases",
+      "owner": "Spanner PM & TPC"
+    },
+    {
+      "id": "asset-7",
+      "title": "MCP Toolbox for Databases & QueryData Agent Kit",
+      "product": "AI & Agentic Databases",
+      "type": "Code & Blueprint",
+      "level": "L300",
+      "description": "Connect ADK and Gemini Enterprise agents securely to AlloyDB, Spanner, Cloud SQL, and Firestore with Remote MCP Server and QueryData Text-to-SQL.",
+      "url": "https://cloud.google.com/blog/products/data-analytics/alloydb-remote-mcp-server-ga-secure-ai-agent-access-to-your-data/",
+      "owner": "AI & Data Cloud TPC"
+    },
+    {
+      "id": "asset-8",
+      "title": "Cloud Blockers & TDB Triaging Dashboard",
+      "product": "All Databases",
+      "type": "Field Tooling",
+      "level": "L200",
+      "description": "Training (go/cb-training) and live dashboard (go/Cloud-Blockers-Dashboards) for filing and tracking Technical Deal Blockers with PM Teams.",
+      "url": "http://go/Cloud-Blockers-Dashboards",
+      "owner": "NorthAm DB CE"
+    }
+  ],
+  "pmDirectory": [
+    { "product": "Cloud SQL", "name": "Sujatha Mandava", "role": "PM Director (Cloud SQL, AlloyDB, DMS, Datastream)" },
+    { "product": "Cloud SQL", "name": "Gopal Ashok", "role": "Group PM, Cloud SQL" },
+    { "product": "Cloud SQL", "name": "Bala Narasimhan", "role": "PM, Cloud SQL for PostgreSQL" },
+    { "product": "Cloud SQL", "name": "Isabella Lubin", "role": "PM, Cloud SQL for MySQL" },
+    { "product": "Cloud SQL", "name": "Shahzeb Farrukh", "role": "PM, Availability & DR" },
+    { "product": "Cloud SQL", "name": "Vinod kumar Subramanian", "role": "PM, Cloud SQL Platform" },
+    { "product": "Cloud SQL", "name": "Shambhu Hegde", "role": "PM, Security & Compliance" },
+    { "product": "AlloyDB", "name": "Sandy Ghai", "role": "PM, AlloyLake + SenseAI" },
+    { "product": "AlloyDB", "name": "Emir Okan", "role": "PM, AlloyDB Platform" },
+    { "product": "AlloyDB", "name": "Sridhar Ranganathan", "role": "PM, Natural Language + AlloyDB Omni" },
+    { "product": "AlloyDB", "name": "Darshana Sivakumar", "role": "PM, AlloyDB AI" },
+    { "product": "AlloyDB", "name": "Bjoern Rost", "role": "PM, Lux Storage (Dogfish)" },
+    { "product": "DMS & Datastream", "name": "Adi Shtatfeld", "role": "PM, Database Migration Service (DMS)" },
+    { "product": "DMS & Datastream", "name": "Asaf Lev", "role": "PM, Database Migration Service (DMS)" },
+    { "product": "DMS & Datastream", "name": "Dhirendra Sinha", "role": "PM, Datastream" },
+    { "product": "Spanner", "name": "Vaibhav Govil", "role": "PM Director (Spanner, Bigtable, Firestore)" },
+    { "product": "Spanner", "name": "Jagan Athreya", "role": "Group PM, Cloud Spanner" },
+    { "product": "Spanner", "name": "Justin Makeig", "role": "PM, Postgres Interface + SQL Features" },
+    { "product": "Spanner", "name": "Piyush Mathur", "role": "PM, Spanner Graph" },
+    { "product": "Spanner", "name": "Nitin Sagar", "role": "PM, Cloud Spanner" },
+    { "product": "Spanner", "name": "Shubhankar Chatterjee", "role": "PM, Observability + BLR" },
+    { "product": "Spanner", "name": "Wenzhe Cao", "role": "PM, Spanner Performance" },
+    { "product": "Bigtable", "name": "Bora Beran", "role": "Group PM, Cloud Bigtable" },
+    { "product": "Bigtable", "name": "Anton Gething", "role": "PM, Bigtable DR + AI" },
+    { "product": "Bigtable", "name": "Christopher Crosbie", "role": "PM, Analytics + CMV" },
+    { "product": "Bigtable", "name": "Louis Cheynel", "role": "PM, Security, Compliance & Migrations" },
+    { "product": "Firestore", "name": "Minh Nguyen", "role": "PM, Cloud Firestore" },
+    { "product": "Oracle@Google Cloud", "name": "Chayan Biswas", "role": "PM Director, Oracle@Google Cloud" },
+    { "product": "Oracle@Google Cloud", "name": "Ahmed Hudda", "role": "PM, Oracle@Google Cloud" },
+    { "product": "Oracle@Google Cloud", "name": "Justin Benton", "role": "PM, Oracle@Google Cloud" },
+    { "product": "Oracle@Google Cloud", "name": "Michelle Burtoft", "role": "PM, Oracle@Google Cloud" }
+  ],
+  "hotlines": [
+    { "product": "Cloud SQL", "group": "g/cloud-sql-hotline", "chatLabel": "Cloud SQL Chat", "url": "http://g/cloud-sql-hotline" },
+    { "product": "AlloyDB", "group": "AlloyDB Field Chat", "chatLabel": "AlloyDB Chat", "url": "https://sites.google.com/google.com/cloud-ce-db/resources" },
+    { "product": "Spanner", "group": "g/cloud-spanner-hotline", "chatLabel": "Spanner Chat", "url": "http://g/cloud-spanner-hotline" },
+    { "product": "Memorystore", "group": "g/cloud-memorystore-hotline", "chatLabel": "Memorystore Chat", "url": "http://g/cloud-memorystore-hotline" },
+    { "product": "Bigtable", "group": "Bigtable Field Chat", "chatLabel": "Bigtable Chat", "url": "https://sites.google.com/google.com/cloud-ce-db/resources" },
+    { "product": "Firestore", "group": "g/cloud-firestore-hotline", "chatLabel": "Firestore Chat", "url": "http://g/cloud-firestore-hotline" },
+    { "product": "DMS & Datastream", "group": "Datastream & CDC Chat", "chatLabel": "DMS & CDC Chat", "url": "https://sites.google.com/google.com/cloud-ce-db/resources" }
+  ],
+  "cepfFramework": {
+    "pcdbe": {
+      "name": "Professional Cloud Database Engineer (PCDBE)",
+      "duration": "2 hours (50-60 multiple choice & multiple select questions)",
+      "delivery": "In-person or remotely proctored",
+      "links": [
+        { "label": "Training Schedules (go/certpreptrainingschedule)", "url": "http://go/certpreptrainingschedule" },
+        { "label": "CEPF Hub (go/levelup-ce)", "url": "http://go/levelup-ce" },
+        { "label": "Cert Prep (go/cloudcertprep)", "url": "http://go/cloudcertprep" },
+        { "label": "DB CE Onboarding (go/DM-ce-onboarding)", "url": "http://go/DM-ce-onboarding" }
+      ]
+    },
+    "levels": [
+      {
+        "level": "CEPF L200",
+        "title": "Practice Application",
+        "requirements": [
+          "Attend the 8-hour Grow course on Business Value Discovery (split across 2 days)",
+          "Pass the Professional Cloud Database Engineer (PCDBE) certification exam"
+        ]
+      },
+      {
+        "level": "CEPF L300",
+        "title": "Recognized Authority",
+        "requirements": [
+          "Hold active L200 status in your primary Data Management practice",
+          "Complete hands-on L300 Challenge Labs & annual refresh by March 31st",
+          "Attend invite-only Advanced Professional Skills training (manager nomination)",
+          "Complete and submit an L300 technical packet for your primary practice"
+        ]
+      },
+      {
+        "level": "CEPF L400",
+        "title": "Elite Expertise",
+        "requirements": [
+          "Attend 3-4 day in-person L400 Academy built with Product Engineering (or direct packet submission)",
+          "Achieve formal L400 Attestation demonstrating Technical Expertise & Innovation plus Thought Leadership & TPC Contribution",
+          "Reviewed by a regional SME, cross-regional SME, and Product team member"
+        ]
+      }
+    ]
+  },
+  "partners": [
+    { "name": "66degrees", "workshops": ["Cloud SQL", "AlloyDB", "Spanner", "Bigtable"], "specialties": "PostgreSQL/MySQL/SQL Server to Cloud SQL & AlloyDB, MySQL to Spanner, HBase/Cassandra to Bigtable" },
+    { "name": "Pythian", "workshops": ["Oracle Workshop", "Cloud SQL", "Oracle BMS"], "specialties": "Oracle to BMS / Oracle@GCP, PostgreSQL/MySQL/SQL Server to Cloud SQL & Spanner" },
+    { "name": "Quantiphi", "workshops": ["Cloud SQL", "AlloyDB", "Bigtable"], "specialties": "Enterprise RDBMS & NoSQL migrations, GenAI on AlloyDB" },
+    { "name": "Searce", "workshops": ["Cloud SQL", "AlloyDB", "Spanner", "Bigtable"], "specialties": "DynamoDB/NoSQL to GCP Databases, Oracle to Bare Metal, Open Source DB migrations" },
+    { "name": "Bitstrapped", "workshops": ["Cloud SQL", "AlloyDB", "Spanner", "Bigtable"], "specialties": "GCP-native database modernization, Cloud SQL, AlloyDB, and Bigtable migrations" },
+    { "name": "Zencore", "workshops": ["Cloud SQL", "Spanner"], "specialties": "High-scale Spanner & Cloud SQL migrations, PostgreSQL & MySQL re-platforming" },
+    { "name": "EPAM", "workshops": ["Oracle to GCP Workshop"], "specialties": "Enterprise Oracle to Bare Metal / AlloyDB, Teradata/Oracle modernization" }
+  ]
+}

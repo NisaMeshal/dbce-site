@@ -1,0 +1,59 @@
+# Cloud Build Pipeline for Database TPC Enablement Platform (dbce-site)
+# Project: demogcct-dataspecialist-279411 | Region: us-west1
+# Triggered automatically on pushes to GitHub (NisaMeshal/dbce-site)
+
+substitutions:
+  _REGION: us-west1
+  _REPO_NAME: dbce-site-repo
+  _SERVICE_NAME: dbce-tpc-platform
+
+steps:
+  # Step 1: Initialize & Ensure Artifact Registry exists via Terraform
+  - id: 'terraform-init-repo'
+    name: 'hashicorp/terraform:1.8'
+    dir: 'terraform'
+    entrypoint: 'sh'
+    args:
+      - '-c'
+      - |
+        terraform init
+        terraform apply -auto-approve \
+          -target=google_project_service.enabled_apis \
+          -target=google_artifact_registry_repository.repo \
+          -var="project_id=${PROJECT_ID}" \
+          -var="region=${_REGION}"
+
+  # Step 2: Build the React + TypeScript Docker Container Image
+  - id: 'docker-build'
+    name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-t'
+      - '${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO_NAME}/${_SERVICE_NAME}:${SHORT_SHA}'
+      - '-t'
+      - '${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO_NAME}/${_SERVICE_NAME}:latest'
+      - '.'
+
+  # Step 3: Push the Container Image to Artifact Registry in us-west1
+  - id: 'docker-push'
+    name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'push'
+      - '--all-tags'
+      - '${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPO_NAME}/${_SERVICE_NAME}'
+
+  # Step 4: Run Full Terraform Apply to update Cloud Run (us-west1), IAM (domain:google.com), and Daily Cloud Scheduler
+  - id: 'terraform-apply-all'
+    name: 'hashicorp/terraform:1.8'
+    dir: 'terraform'
+    entrypoint: 'sh'
+    args:
+      - '-c'
+      - |
+        terraform apply -auto-approve \
+          -var="project_id=${PROJECT_ID}" \
+          -var="region=${_REGION}" \
+          -var="image_tag=${SHORT_SHA}"
+
+options:
+  logging: CLOUD_LOGGING_ONLY

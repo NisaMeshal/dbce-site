@@ -1,0 +1,93 @@
+{
+  "specializations": [
+    {
+      "name": "AlloyDB & AlloyDB Omni",
+      "products": ["AlloyDB for PostgreSQL", "AlloyDB AI", "AlloyDB Omni"],
+      "focus": "Enterprise PostgreSQL migrations, ScaNN vector search, Hybrid Search (BM25 + RRF), and AI agents."
+    },
+    {
+      "name": "Cloud SQL + DMS & Datastream",
+      "products": ["Cloud SQL (PG, MySQL, SQL Server)", "Database Migration Service", "Datastream"],
+      "focus": "Enterprise Plus adoption, Blue-Green deployments, Gemini code conversion, and CDC streaming."
+    },
+    {
+      "name": "Cloud Spanner",
+      "products": ["Cloud Spanner", "Spanner Graph", "Spanner Omni", "Spanner Columnar Engine"],
+      "focus": "Unlimited scale transactional workloads, multi-model graph/vector queries, and Iceberg catalogs."
+    },
+    {
+      "name": "Cloud Bigtable",
+      "products": ["Cloud Bigtable", "Bigtable In-Memory Tier", "Tiered Storage"],
+      "focus": "Sub-millisecond P99 NoSQL at petabyte scale, Cassandra/HBase/ScyllaDB migrations."
+    },
+    {
+      "name": "Firestore",
+      "products": ["Cloud Firestore", "MongoDB Compatibility", "Advanced Query Engine"],
+      "focus": "Serverless document database, zero-code-change MongoDB migrations, and mobile/web AI apps."
+    },
+    {
+      "name": "Memorystore",
+      "products": ["Memorystore for Valkey 9.1", "Memorystore for Redis Cluster"],
+      "focus": "Microsecond caching, 3x QPS scaling, and short-term AI agent session memory."
+    },
+    {
+      "name": "Oracle@Google Cloud & BMS",
+      "products": ["Oracle Database@Google Cloud", "Exadata", "Autonomous Database", "Bare Metal Solution"],
+      "focus": "Mission-critical Oracle workloads natively in GCP data centers connected to Vertex AI and BigQuery."
+    }
+  ],
+  "leadership": [
+    { "name": "Pritesh Jani", "ldap": "priteshjani", "role": "Global & NorthAm Data Management TPC Captain", "region": "NorthAm (US)" },
+    { "name": "Douglas Feliciani", "ldap": "douglasrf", "role": "Global Enablement Co-Captain, Data Management", "region": "Global (US)" },
+    { "name": "Luke Kwiecinski", "ldap": "lfk", "role": "Global Technical Co-Captain, Data Management", "region": "Global (US)" },
+    { "name": "Joshua Vickery", "ldap": "jvickery", "role": "Global Engagement Co-Captain & NorthAm Secondary Co-Captain", "region": "Global / NorthAm" },
+    { "name": "Nisa Meshal", "ldap": "nisameshal", "role": "NorthAm Data Management TPC Secondary Co-Captain & Portal Lead", "region": "NorthAm (US)" },
+    { "name": "Winston Douglas", "ldap": "winstondouglas", "role": "Global Regional Co-Captain, Data Management", "region": "Global (US)" },
+    { "name": "Vartika Mehta", "ldap": "vartikamehta", "role": "Global Role-Based Co-Captain, Data Management", "region": "Global (US)" },
+    { "name": "Mose Tronci", "ldap": "mtronci", "role": "EMEA Data Management Practice Lead", "region": "EMEA (GB)" },
+    { "name": "Tarun Chatterjee", "ldap": "tarchatt", "role": "APAC Data Management Practice Specialist", "region": "APAC (AU)" },
+    { "name": "Daichi Egawa", "ldap": "daichie", "role": "Japan Data Management Specialist", "region": "JAPAN (JP)" },
+    { "name": "Maurilio Pereira", "ldap": "mauriliodp", "role": "LATAM Database Practice Lead", "region": "LATAM (BR)" },
+    { "name": "Vijay Pandurengan", "ldap": "pandurengan", "role": "PSO US Database Engineering Lead", "region": "PSO (US)" },
+    { "name": "Fabio Higa", "ldap": "higaf", "role": "TAM US Data Management Lead", "region": "TAM (US)" },
+    { "name": "John McAnulty", "ldap": "jmcanulty", "role": "US Public Sector Data Management Lead", "region": "US PubSec" }
+  ],
+  "expertContributors": [
+    {
+      "name": "Nisa Meshal",
+      "ldap": "nisameshal",
+      "award": "Q3 '26 Data TPC Expert Contributor",
+      "impact": "Designed and launched the NorthAm Data Management portal, built reusable AlloyDB demo architectures (live on go/demos), and archived enablement recordings/interlocks for the community."
+    },
+    {
+      "name": "Joshua Vickery",
+      "ldap": "jvickery",
+      "award": "Q3 '26 Data TPC Expert Contributor",
+      "impact": "Drove peer-to-peer enablement in the Database TPC by organizing structured engagement sessions and coordinating AI-focused product interlocks and PM feedback loops."
+    },
+    {
+      "name": "Neil Kolban",
+      "ldap": "kolban",
+      "award": "Q3 '26 Data TPC Expert Contributor",
+      "impact": "Unblocked field teams across Knowledge Catalog, Apache Iceberg, and database integrations through benchmarks, troubleshooting guides, and GitHub notebooks."
+    },
+    {
+      "name": "Ryan Haney",
+      "ldap": "ryanhaney",
+      "award": "Q3 '26 Data TPC Expert Contributor",
+      "impact": "Built reusable Data Governance demo assets and mentored peers on Data Lineage, Insights, and competitive positioning."
+    },
+    {
+      "name": "Andrei Fateev",
+      "ldap": "afateev",
+      "award": "Q3 '26 Data TPC Expert Contributor",
+      "impact": "Provided architecture reviews for complex dual-region HA streaming deployments and organized TPC enablement sessions."
+    },
+    {
+      "name": "Praveen Akunuru",
+      "ldap": "pakunuru",
+      "award": "Q3 '26 Data TPC Expert Contributor",
+      "impact": "Led forums and interlocks consolidating field pain points into engineering roadmap feedback and distributed field collateral."
+    }
+  ]
+}

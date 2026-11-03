@@ -1,0 +1,362 @@
+[
+  {
+    "id": "cu-001",
+    "title": "Beyond Migration: Using Database Migration Service for disk shrinking",
+    "url": "https://cloud.google.com/blog/products/databases/use-dms-to-shrink-cloud-sql-for-sql-server-disk/",
+    "publishedAt": "2026-11-02T17:16:35Z",
+    "products": ["DMS & Datastream", "Cloud SQL"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Learn how to use Google Cloud Database Migration Service (DMS) beyond standard migrations to shrink over-provisioned Cloud SQL for SQL Server disks with minimal downtime."
+  },
+  {
+    "id": "cu-002",
+    "title": "How to upgrade embedding models in AlloyDB AI with zero downtime",
+    "url": "https://cloud.google.com/blog/products/databases/upgrade-embedding-models-in-alloydb-ai-with-zero-downtime/",
+    "publishedAt": "2026-11-01T18:41:27Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Step-by-step architecture for transitioning vector embeddings and ScaNN indexes to newer Gemini embedding models in AlloyDB AI with zero production application downtime."
+  },
+  {
+    "id": "cu-003",
+    "title": "What’s new with Google Data Cloud (October 2026 Roundup)",
+    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+    "publishedAt": "2026-10-29T19:41:21Z",
+    "products": ["AlloyDB", "Spanner", "Cloud SQL", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Monthly digest of launches across Google Data Cloud, including AlloyDB Omni observability, Cloud SQL MySQL blue-green deployments, and Spanner Iceberg catalog integration."
+  },
+  {
+    "id": "cu-004",
+    "title": "Near-zero downtime upgrades: Announcing Cloud SQL for MySQL blue-green deployments",
+    "url": "https://cloud.google.com/blog/products/databases/cloud-sql-blue-green-deployments/",
+    "publishedAt": "2026-10-28T16:46:41Z",
+    "products": ["Cloud SQL"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Cloud SQL for MySQL now supports managed blue-green deployments to safely test and cut over major/minor version upgrades and schema changes with near-zero downtime."
+  },
+  {
+    "id": "cu-005",
+    "title": "Introducing the AlloyDB Omni web UI for easier cluster observability",
+    "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-delivers-a-web-ui-for-cluster-observability/",
+    "publishedAt": "2026-10-28T16:31:43Z",
+    "products": ["AlloyDB"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "AlloyDB Omni introduces a built-in web UI delivering Query Insights, system telemetry, and cluster health monitoring for self-managed and hybrid PostgreSQL deployments."
+  },
+  {
+    "id": "cu-006",
+    "title": "Powering the agentic enterprise with latest innovations in Oracle AI Database@Google Cloud",
+    "url": "https://cloud.google.com/blog/products/databases/oracle-ai-databasegoogle-cloud-whats-new-at-oracle-ai-world/",
+    "publishedAt": "2026-10-27T19:36:27Z",
+    "products": ["Oracle@Google Cloud", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Highlights from Oracle AI World showcasing Oracle AI Database@Google Cloud, Vertex AI integrations, and expanded regional availability for mission-critical Oracle workloads."
+  },
+  {
+    "id": "cu-007",
+    "title": "Managed Apache Iceberg at scale: How Spanner powers Lakehouse runtime catalog",
+    "url": "https://cloud.google.com/blog/products/data-analytics/lakehouse-runtime-catalog-powered-by-spanner/",
+    "publishedAt": "2026-10-06T16:06:12Z",
+    "products": ["Spanner"],
+    "contentType": "Architecture / AI",
+    "source": "Cloud Updates 📢",
+    "summary": "Deep dive into how Cloud Spanner provides globally consistent, high-concurrency metadata management for Apache Iceberg open lakehouse catalogs."
+  },
+  {
+    "id": "cu-008",
+    "title": "AlloyDB: A unified database engine for hybrid search",
+    "url": "https://cloud.google.com/blog/products/databases/simplify-ai-search-with-alloydb-hybrid-search-and-rrf/",
+    "publishedAt": "2026-10-06T15:56:34Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Architecture / AI",
+    "source": "Cloud Updates 📢",
+    "summary": "Combine semantic vector search (ScaNN) and lexical keyword search (BM25) using Reciprocal Rank Fusion (RRF) directly inside AlloyDB for high-precision RAG."
+  },
+  {
+    "id": "cu-009",
+    "title": "How to implement long-term AI agent memory in AlloyDB and Memorystore for Valkey",
+    "url": "https://cloud.google.com/blog/products/databases/implementing-long-term-ai-agent-memory-in-alloydb-and-memorystore/",
+    "publishedAt": "2026-10-02T16:11:37Z",
+    "products": ["AlloyDB", "Memorystore", "AI & Agentic Databases"],
+    "contentType": "Architecture / AI",
+    "source": "Cloud Updates 📢",
+    "summary": "Reference architecture pairing Memorystore for Valkey (sub-millisecond short-term session memory) with AlloyDB AI (semantic episodic & long-term memory) for multi-agent systems."
+  },
+  {
+    "id": "cu-010",
+    "title": "Announcing Spanner queues: Transactional messaging for agentic workloads and beyond",
+    "url": "https://cloud.google.com/blog/products/databases/spanner-queues-provide-native-transactional-messaging/",
+    "publishedAt": "2026-10-02T16:01:26Z",
+    "products": ["Spanner", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Spanner Queues deliver native transactional messaging inside Spanner, eliminating dual-write bugs between operational databases and message brokers for agentic workflows."
+  },
+  {
+    "id": "cu-011",
+    "title": "Spanner Omni, now GA: A distributed, multi-model database that you can deploy anywhere",
+    "url": "https://cloud.google.com/blog/products/databases/spanner-omni-deploy-anywhere-version-of-spanner-is-now-ga/",
+    "publishedAt": "2026-09-30T16:06:16Z",
+    "products": ["Spanner"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Spanner Omni reaches General Availability, bringing Spanner's multi-model relational, graph, vector, and full-text capabilities to containers, on-premises, and edge environments."
+  },
+  {
+    "id": "cu-012",
+    "title": "Unlock 3x QPS and microsecond latency with Memorystore for Valkey 9.1",
+    "url": "https://cloud.google.com/blog/products/databases/memorystore-for-valkey-9-1-3x-qps-caching/",
+    "publishedAt": "2026-09-25T16:16:50Z",
+    "products": ["Memorystore"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Memorystore for Valkey 9.1 delivers up to 3x higher throughput and microsecond latency for high-scale caching, leaderboards, and real-time AI feature serving."
+  },
+  {
+    "id": "cu-013",
+    "title": "AlloyDB delivers PostgreSQL for agents: Real-time data at agent scale, with full workload isolation",
+    "url": "https://cloud.google.com/blog/products/databases/announcing-postgresql-for-agents-in-alloydb/",
+    "publishedAt": "2026-09-24T14:41:29Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "New AlloyDB capabilities designed specifically for high-concurrency autonomous agents, providing strict workload isolation, connection pooling, and natural language querying."
+  },
+  {
+    "id": "cu-014",
+    "title": "A new, no-compromises database architecture for the agentic era",
+    "url": "https://cloud.google.com/blog/products/databases/alloydbs-agentic-database-architecture/",
+    "publishedAt": "2026-09-24T14:41:29Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Architecture / AI",
+    "source": "Cloud Updates 📢",
+    "summary": "Architectural deep dive into how Google Cloud databases combine transactional integrity, real-time columnar analytics, and native AI functions for agentic applications."
+  },
+  {
+    "id": "cu-015",
+    "title": "Announcing Native BM25 Ranking in AlloyDB and Cloud SQL",
+    "url": "https://cloud.google.com/blog/products/databases/native-bm25-search-in-alloydb-and-cloud-sql/",
+    "publishedAt": "2026-09-18T16:41:40Z",
+    "products": ["AlloyDB", "Cloud SQL", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Native BM25 lexical scoring in AlloyDB and Cloud SQL for PostgreSQL accelerates full-text search and hybrid retrieval without external search engines."
+  },
+  {
+    "id": "cu-016",
+    "title": "How a solo founder runs a five-continent tender platform on AlloyDB and MCP",
+    "url": "https://cloud.google.com/blog/products/databases/solo-founder-runs-a-global-tender-platform-on-alloydb-and-mcp/",
+    "publishedAt": "2026-09-17T16:16:31Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Customer Story",
+    "source": "Cloud Updates 📢",
+    "summary": "Customer spotlight on operating a global procurement intelligence platform using AlloyDB for PostgreSQL and the MCP Toolbox for Databases."
+  },
+  {
+    "id": "cu-017",
+    "title": "Enterprise-grade PostgreSQL with AlloyDB Omni RPM Orchestrator is generally available",
+    "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-rpm-orchestrator-is-generally-available/",
+    "publishedAt": "2026-09-09T19:46:47Z",
+    "products": ["AlloyDB"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "AlloyDB Omni RPM Orchestrator is now GA, bringing automated high availability, failover, and backup orchestration to bare-metal and VM Linux deployments."
+  },
+  {
+    "id": "cu-018",
+    "title": "Beyond DMS: Accelerating Migrations SQL Server Logins and Users to Cloud SQL",
+    "url": "https://cloud.google.com/blog/products/databases/how-to-replicate-sql-server-logins-and-passwords-to-cloud-sql/",
+    "publishedAt": "2026-09-09T16:36:43Z",
+    "products": ["Cloud SQL", "DMS & Datastream"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Best practices and automation scripts for migrating SQL Server logins, SIDs, password hashes, and database permissions seamlessly to Cloud SQL for SQL Server."
+  },
+  {
+    "id": "cu-019",
+    "title": "Spanner: Removing cumulative mutation limits for DML transactions",
+    "url": "https://cloud.google.com/blog/products/databases/spanner-removes-dml-mutation-limits/",
+    "publishedAt": "2026-09-09T16:16:33Z",
+    "products": ["Spanner"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Cloud Spanner removes cumulative mutation limits for large DML transactions, simplifying batch updates and enterprise migrations from legacy relational engines."
+  },
+  {
+    "id": "cu-020",
+    "title": "Spanner migrations: Automating dual-write with Antigravity CLI for minimal disruption",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/using-antigravity-cli-to-streamline-dual-write-database-migration/",
+    "publishedAt": "2026-09-04T16:06:41Z",
+    "products": ["Spanner", "DMS & Datastream"],
+    "contentType": "Architecture / AI",
+    "source": "Cloud Updates 📢",
+    "summary": "How practitioners use agentic coding tools and Antigravity CLI to generate dual-write adapters and validation harnesses for zero-downtime Spanner migrations."
+  },
+  {
+    "id": "cu-021",
+    "title": "How AlloyDB ScaNN scales vector search to 10 billion vectors",
+    "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-four-level-tree-improves-vector-search/",
+    "publishedAt": "2026-08-20T16:16:36Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Architecture / AI",
+    "source": "Cloud Updates 📢",
+    "summary": "Engineering deep dive into AlloyDB's four-level tree ScaNN vector index architecture, scaling billion-scale similarity search with low memory footprint."
+  },
+  {
+    "id": "cu-022",
+    "title": "Accelerate PostgreSQL migrations using Gemini in Database Migration Service",
+    "url": "https://cloud.google.com/blog/products/databases/accelerate-postgresql-migrations-with-gemini-in-dms/",
+    "publishedAt": "2026-08-11T16:16:40Z",
+    "products": ["DMS & Datastream", "AlloyDB", "Cloud SQL", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Gemini-assisted code conversion in DMS automatically translates Oracle PL/SQL and SQL Server T-SQL stored procedures, triggers, and functions into PostgreSQL."
+  },
+  {
+    "id": "cu-023",
+    "title": "Introducing Database Operations Agents: The future of autonomous database management",
+    "url": "https://cloud.google.com/blog/products/databases/deep-dive-on-new-ai-powered-database-agents/",
+    "publishedAt": "2026-08-04T16:11:25Z",
+    "products": ["AI & Agentic Databases", "AlloyDB", "Cloud SQL", "Spanner"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Meet Google Cloud's AI-powered Database Operations Agents inside Database Center for proactive index tuning, slow-query root-cause analysis, and fleet governance."
+  },
+  {
+    "id": "cu-024",
+    "title": "How Target is enhancing retail discovery and cutting database maintenance by 50% with Spanner Graph",
+    "url": "https://cloud.google.com/blog/topics/retail/how-target-rebuilt-retail-discovery-with-spanner-graph/",
+    "publishedAt": "2026-08-04T16:11:24Z",
+    "products": ["Spanner"],
+    "contentType": "Customer Story",
+    "source": "Cloud Updates 📢",
+    "summary": "Target modernized its product catalog and retail discovery engine using Spanner Graph, unifying relational and graph queries while cutting operational overhead by 50%."
+  },
+  {
+    "id": "cu-025",
+    "title": "Multiple result sets: How Database Migration Service automates SQL Server to PostgreSQL translation",
+    "url": "https://cloud.google.com/blog/products/databases/automating-postgres-translations-with-database-migration-service/",
+    "publishedAt": "2026-08-04T16:11:23Z",
+    "products": ["DMS & Datastream", "AlloyDB", "Cloud SQL"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "How DMS solves complex T-SQL multi-result-set stored procedure conversions when modernizing SQL Server workloads to AlloyDB or Cloud SQL for PostgreSQL."
+  },
+  {
+    "id": "cu-026",
+    "title": "AlloyDB adds group authentication to secure enterprise scale and AI agents",
+    "url": "https://cloud.google.com/blog/products/databases/alloydb-adds-group-authentication-to-secure-enterprise-scale-and-ai-agents/",
+    "publishedAt": "2026-07-30T16:06:23Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Centralize IAM group authentication and role inheritance in AlloyDB to govern both human practitioners and autonomous AI agent identities at scale."
+  },
+  {
+    "id": "cu-027",
+    "title": "Supercharging pgvector: 4x faster HNSW vector search with AlloyDB",
+    "url": "https://cloud.google.com/blog/products/databases/supercharge-pgvector-4x-faster-hnsw-with-alloydb/",
+    "publishedAt": "2026-07-21T16:06:40Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Benchmark analysis showing how AlloyDB's storage and caching optimizations accelerate standard pgvector HNSW workloads up to 4x over open-source PostgreSQL."
+  },
+  {
+    "id": "cu-028",
+    "title": "Building the AI-defined vehicle with Android, Google Cloud, and Nexus SDV on Bigtable",
+    "url": "https://cloud.google.com/blog/products/databases/nexus-sdv-uses-bigtable-android-automotive-for-agentic-vehicles/",
+    "publishedAt": "2026-07-13T16:06:18Z",
+    "products": ["Bigtable"],
+    "contentType": "Customer Story",
+    "source": "Cloud Updates 📢",
+    "summary": "How Cloud Bigtable ingests high-velocity connected vehicle telemetry to power real-time agentic diagnostics and in-vehicle Android Automotive experiences."
+  },
+  {
+    "id": "cu-029",
+    "title": "The fully-managed Remote MCP Server for AlloyDB is now Generally Available",
+    "url": "https://cloud.google.com/blog/products/data-analytics/alloydb-remote-mcp-server-ga-secure-ai-agent-access-to-your-data/",
+    "publishedAt": "2026-06-01T16:11:48Z",
+    "products": ["AlloyDB", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Connect Gemini, Claude, and custom ADK agents securely to AlloyDB using the fully-managed Remote Model Context Protocol (MCP) Server, now GA."
+  },
+  {
+    "id": "cu-030",
+    "title": "How Atlas scales hundreds of merchant databases with Cloud SQL Enterprise Plus edition",
+    "url": "https://cloud.google.com/blog/products/databases/how-atlas-scales-hundreds-of-cloud-sql-databases/",
+    "publishedAt": "2026-06-16T16:06:35Z",
+    "products": ["Cloud SQL"],
+    "contentType": "Customer Story",
+    "source": "Cloud Updates 📢",
+    "summary": "Atlas leverages Cloud SQL Enterprise Plus data cache and near-zero downtime maintenance to manage hundreds of multi-tenant e-commerce databases."
+  },
+  {
+    "id": "cu-031",
+    "title": "Meet the latest Database Center, now with Gemini-powered fleet intelligence",
+    "url": "https://cloud.google.com/blog/products/databases/database-center-improvements-from-next26/",
+    "publishedAt": "2026-05-11T20:01:45Z",
+    "products": ["AI & Agentic Databases", "AlloyDB", "Cloud SQL", "Spanner", "Bigtable", "Firestore", "Memorystore"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Database Center delivers a single pane of glass for security posture, backup compliance, and Gemini-powered performance recommendations across your entire database fleet."
+  },
+  {
+    "id": "cu-032",
+    "title": "Future-proof your data strategy: AlloyDB adds PostgreSQL 18 and new Extended Support",
+    "url": "https://cloud.google.com/blog/products/databases/postgres-18-and-extended-support-for-legacy-versions-in-alloydb/",
+    "publishedAt": "2026-05-11T16:11:33Z",
+    "products": ["AlloyDB"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "AlloyDB adds day-one support for PostgreSQL 18 features alongside Extended Support options for enterprise lifecycle planning."
+  },
+  {
+    "id": "cu-033",
+    "title": "New Bigtable in-memory tier for sub-millisecond read latency",
+    "url": "https://cloud.google.com/blog/products/databases/scaling-real-time-performance-with-bigtable-in-memory-tier/",
+    "publishedAt": "2026-05-07T16:11:49Z",
+    "products": ["Bigtable"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Cloud Bigtable introduces an integrated in-memory caching tier delivering sub-millisecond P99 read latencies for ad-tech, personalization, and fraud detection."
+  },
+  {
+    "id": "cu-034",
+    "title": "Firestore at Next '26: Unlock agentic development, search and MongoDB compatibility",
+    "url": "https://cloud.google.com/blog/products/databases/firestore-agentic-ai-search-and-mongodb-compatibility/",
+    "publishedAt": "2026-05-04T16:06:55Z",
+    "products": ["Firestore", "AI & Agentic Databases"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Run MongoDB-compatible applications on Firestore with zero code changes, paired with vector search and MCP Toolbox integrations for serverless AI apps."
+  },
+  {
+    "id": "cu-035",
+    "title": "Oracle Database@Google Cloud: The foundation for the Agentic Enterprise",
+    "url": "https://cloud.google.com/blog/topics/partners/the-foundation-for-the-agentic-enterprise-built-with-oracle-database-at-google-cloud/",
+    "publishedAt": "2026-04-22T12:11:24Z",
+    "products": ["Oracle@Google Cloud"],
+    "contentType": "Blog Post",
+    "source": "Cloud Updates 📢",
+    "summary": "Deploy Oracle Exadata and Autonomous Database natively inside Google Cloud data centers with low-latency interconnect to Vertex AI and BigQuery."
+  },
+  {
+    "id": "cu-036",
+    "title": "QueryData helps agents turn natural language into queries for AlloyDB, Cloud SQL and Spanner",
+    "url": "https://cloud.google.com/blog/products/databases/introducing-querydata-for-near-100-percent-accurate-data-agents/",
+    "publishedAt": "2026-04-10T16:06:33Z",
+    "products": ["AI & Agentic Databases", "AlloyDB", "Cloud SQL", "Spanner"],
+    "contentType": "Architecture / AI",
+    "source": "Cloud Updates 📢",
+    "summary": "QueryData leverages BIRD-benchmark-leading Text-to-SQL semantic layers to give data agents near-100% SQL generation accuracy across AlloyDB, Cloud SQL, and Spanner."
+  }
+]
