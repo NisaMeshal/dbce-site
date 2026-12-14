@@ -9,7 +9,8 @@ export default defineConfig({
     sourcemap: false,
   },
   server: {
-    host: '127.0.0.1',
+    host: '0.0.0.0', // Listen on all network interfaces
+    allowedHosts: true, // Allow Cloud Workstations & Google Proxy domains
     port: 5173,
     proxy: {
       '/api': {
